@@ -14,6 +14,13 @@ AI &amp; Data Science · B.Tech<br>
 </div>
 
 ---
+<br>
+
+<p align="center">
+  <img src="github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation on a GitHub contribution graph">
+</p>
+
+----
 
 <h3 align="center">Technology</h3>
 
