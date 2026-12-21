@@ -5,47 +5,76 @@
 AI &amp; Data Science · B.Tech<br>
 <sub>Computer vision and applied machine learning, mostly in Python.</sub>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake-dark.svg" width="100%" alt="Snake animation moving across my GitHub contribution graph">
-</picture>
+<p>
+<a href="mailto:fcherylimn@gmail.com"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;Email</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://leetcode.com/u/Cherylin_Andrea/"><img src="https://api.iconify.design/simple-icons/leetcode.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;LeetCode</a>
+</p>
 
 </div>
 
 ---
 
-### Selected work
+<h3 align="center">Technology</h3>
 
-**◆ [EmoTune](https://github.com/cherylinandrea/EMOTUNE)** &nbsp;<sub>V1 in progress</sub><br>
-Emotion-aware music recommendation, with webcam frames kept in the browser.<br>
-<sub><code>PyTorch</code> <code>ONNX</code> <code>MediaPipe</code> <code>FastAPI</code> <code>Next.js</code></sub>
+<br>
 
-**◆ [RoadTrackAI](https://github.com/cherylinandrea/RoadTrack-AI)**<br>
-Road damage detection with severity scoring, mapping and maintenance forecasting.<br>
-<sub><code>YOLOv11</code> <code>XGBoost</code> <code>FastAPI</code> <code>PostGIS</code> <code>Next.js</code></sub>
+<p align="center"><sub><b>Languages</b></sub></p>
+<p align="center">
+<img src="https://api.iconify.design/simple-icons/python.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/octicon/database-24.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;SQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/typescript.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;TypeScript
+</p>
+
+<br>
+
+<p align="center"><sub><b>Machine Learning</b></sub></p>
+<p align="center">
+<img src="https://api.iconify.design/simple-icons/pytorch.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;PyTorch&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;scikit-learn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/octicon/workflow-24.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;XGBoost&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/numpy.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;NumPy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/pandas.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;pandas
+</p>
+
+<br>
+
+<p align="center"><sub><b>Computer Vision</b></sub></p>
+<p align="center">
+<img src="https://api.iconify.design/simple-icons/yolo.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;YOLO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/opencv.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;OpenCV&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/mediapipe.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;MediaPipe&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/onnx.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;ONNX
+</p>
+
+<br>
+
+<p align="center"><sub><b>Backend &amp; Development</b></sub></p>
+<p align="center">
+<img src="https://api.iconify.design/simple-icons/fastapi.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;FastAPI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;PostgreSQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/react.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;React&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Next.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Tailwind&nbsp;CSS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/docker.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Docker
+</p>
+
+<br>
+
+<p align="center"><sub><b>Tools</b></sub></p>
+<p align="center">
+<img src="https://api.iconify.design/simple-icons/git.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Git&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://api.iconify.design/simple-icons/github.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;GitHub
+</p>
 
 ---
 
-### Toolkit
+### Projects
 
-| | |
-|:--|:--|
-| **ML** | Python · PyTorch · scikit-learn · XGBoost · pandas · NumPy |
-| **Vision** | YOLO · OpenCV · MediaPipe · ONNX |
-| **Build** | FastAPI · PostgreSQL · TypeScript · React · Next.js · Docker |
+**[EmoTune](https://github.com/cherylinandrea/EMOTUNE)**: emotion-aware music recommendation from facial expressions.
+
+**[RoadTrackAI](https://github.com/cherylinandrea/RoadTrack-AI)**: road damage detection, mapping and maintenance forecasting.
 
 ### Currently exploring
 
-Agentic AI &nbsp;/&nbsp; LLM applications &nbsp;/&nbsp; Machine learning
-
----
-
-<div align="center">
-
-Open to AI/ML and software engineering roles.
-
-[LinkedIn](https://www.linkedin.com/in/cherylin-andrea-666ch6x6)<!-- Add your address, then move this inside the line above: &nbsp;·&nbsp; [Email](mailto:YOUR_EMAIL) -->
-
-</div>
+Agentic AI · LLM Applications · RAG · Advanced Machine Learning
