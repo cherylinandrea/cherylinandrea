@@ -1,50 +1,51 @@
-<img src="hero.svg" width="100%" alt="Cherylin Andrea. AI and Data Science, final-year B.Tech. Computer vision and applied machine learning.">
+<div align="center">
 
-I work mainly in Python, on computer vision and applied ML. I’m looking for AI/ML engineering and related software engineering roles.
+# Cherylin Andrea
 
-## Selected work
-
-<!-- To add a project: copy one block, from its image to the closing line. The image is optional; a "### Name" heading works too. -->
-
-<a href="https://github.com/cherylinandrea/EMOTUNE"><img src="emotune.svg" width="100%" alt="EmoTune: facial expression to music"></a>
-
-Emotion-aware music recommendation designed for privacy: webcam frames stay in the browser.
-
-- Seven-class emotion model (EfficientNetV2-S, FER2013) with ONNX export for in-browser inference
-- Face detection and temporal smoothing to steady the predictions
-- FastAPI service that maps an emotional signal to Spotify links
-
-`PyTorch` `ONNX Runtime Web` `MediaPipe` `FastAPI` `Next.js` `TypeScript`
-
-**[Repository](https://github.com/cherylinandrea/EMOTUNE)** · V1 in progress
+AI &amp; Data Science · Final-year B.Tech<br>
+<sub>Computer vision and applied machine learning, mostly in Python.</sub>
 
 <br>
 
-<a href="https://github.com/cherylinandrea/RoadTrack-AI"><img src="roadtrack.svg" width="100%" alt="RoadTrackAI: road damage detection"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake.svg" width="100%" alt="Snake animation moving across my GitHub contribution graph">
+</picture>
 
-Road monitoring platform that goes from a photo of the surface to a maintenance priority.
+</div>
 
-- YOLOv11 detection across seven damage classes, with severity scoring
-- Geotagged defects on a map, plus analytics and reporting views
-- XGBoost deterioration forecasting, trained on synthetic data
-- Damage-aware routing on top of OSRM
+---
 
-`YOLOv11` `XGBoost` `FastAPI` `PostGIS` `Next.js` `Leaflet`
+### Selected work
 
-**[Repository](https://github.com/cherylinandrea/RoadTrack-AI)**
+**◆ [EmoTune](https://github.com/cherylinandrea/EMOTUNE)** &nbsp;<sub>V1 in progress</sub><br>
+Emotion-aware music recommendation, with webcam frames kept in the browser.<br>
+<sub><code>PyTorch</code> <code>ONNX</code> <code>MediaPipe</code> <code>FastAPI</code> <code>Next.js</code></sub>
 
-## Technical stack
+**◆ [RoadTrackAI](https://github.com/cherylinandrea/RoadTrack-AI)**<br>
+Road damage detection with severity scoring, mapping and maintenance forecasting.<br>
+<sub><code>YOLOv11</code> <code>XGBoost</code> <code>FastAPI</code> <code>PostGIS</code> <code>Next.js</code></sub>
 
-**Machine learning**&emsp;Python, PyTorch, scikit-learn, XGBoost, NumPy, pandas<br>
-**Computer vision**&emsp;Ultralytics YOLO, OpenCV, MediaPipe, ONNX<br>
-**Backend and data**&emsp;FastAPI, PostgreSQL with PostGIS<br>
-**Web**&emsp;TypeScript, React, Next.js, Tailwind CSS<br>
-**Tooling**&emsp;Git, Docker
+---
 
-## Currently exploring
+### Toolkit
 
-Agentic AI and LLM applications, alongside deeper work in machine learning and computer vision.
+| | |
+|:--|:--|
+| **ML** | Python · PyTorch · scikit-learn · XGBoost · pandas · NumPy |
+| **Vision** | YOLO · OpenCV · MediaPipe · ONNX |
+| **Build** | FastAPI · PostgreSQL · TypeScript · React · Next.js · Docker |
 
-## Connect
+### Currently exploring
 
-[LinkedIn](https://www.linkedin.com/in/cherylin-andrea-666ch6x6) · [All repositories](https://github.com/cherylinandrea?tab=repositories)
+Agentic AI &nbsp;/&nbsp; LLM applications &nbsp;/&nbsp; Machine learning
+
+---
+
+<div align="center">
+
+Open to AI/ML and software engineering roles.
+
+[LinkedIn](https://www.linkedin.com/in/cherylin-andrea-666ch6x6)<!-- Add your address, then move this inside the line above: &nbsp;·&nbsp; [Email](mailto:YOUR_EMAIL) -->
+
+</div>
