@@ -1,7 +1,7 @@
 <div align="center">
 
 # Cherylin Andrea
-
+ Agentic AI Engineer<br>
 AI &amp; Data Science · B.Tech<br>
 <sub>Computer vision and applied machine learning, mostly in Python.</sub>
 
@@ -75,12 +75,6 @@ AI &amp; Data Science · B.Tech<br>
 </p>
 
 ---
-
-### Projects
-
-**[EmoTune](https://github.com/cherylinandrea/EMOTUNE)**: emotion-aware music recommendation from facial expressions.
-
-**[RoadTrackAI](https://github.com/cherylinandrea/RoadTrack-AI)**: road damage detection, mapping and maintenance forecasting.
 
 ### Currently exploring
 
