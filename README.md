@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Cherylin Andrea. AI and Data Science, final-year B.Tech. Computer vision and applied machine learning.">
+<img src="hero.svg" width="100%" alt="Cherylin Andrea. AI and Data Science, final-year B.Tech. Computer vision and applied machine learning.">
 
 I work mainly in Python, on computer vision and applied ML. I’m looking for AI/ML engineering and related software engineering roles.
 
@@ -6,7 +6,7 @@ I work mainly in Python, on computer vision and applied ML. I’m looking for AI
 
 <!-- To add a project: copy one block, from its image to the closing line. The image is optional; a "### Name" heading works too. -->
 
-<a href="https://github.com/cherylinandrea/EMOTUNE"><img src="assets/emotune.svg" width="100%" alt="EmoTune: facial expression to music"></a>
+<a href="https://github.com/cherylinandrea/EMOTUNE"><img src="emotune.svg" width="100%" alt="EmoTune: facial expression to music"></a>
 
 Emotion-aware music recommendation designed for privacy: webcam frames stay in the browser.
 
@@ -20,7 +20,7 @@ Emotion-aware music recommendation designed for privacy: webcam frames stay in t
 
 <br>
 
-<a href="https://github.com/cherylinandrea/RoadTrack-AI"><img src="assets/roadtrack.svg" width="100%" alt="RoadTrackAI: road damage detection"></a>
+<a href="https://github.com/cherylinandrea/RoadTrack-AI"><img src="roadtrack.svg" width="100%" alt="RoadTrackAI: road damage detection"></a>
 
 Road monitoring platform that goes from a photo of the surface to a maintenance priority.
 
