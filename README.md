@@ -9,7 +9,7 @@ AI &amp; Data Science · Final-year B.Tech<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake.svg" width="100%" alt="Snake animation moving across my GitHub contribution graph">
+  <img src="https://raw.githubusercontent.com/cherylinandrea/cherylinandrea/output/snake-dark.svg" width="100%" alt="Snake animation moving across my GitHub contribution graph">
 </picture>
 
 </div>
