@@ -2,7 +2,7 @@
 
 # Cherylin Andrea
 
-AI &amp; Data Science · Final-year B.Tech<br>
+AI &amp; Data Science · B.Tech<br>
 <sub>Computer vision and applied machine learning, mostly in Python.</sub>
 
 <br>
