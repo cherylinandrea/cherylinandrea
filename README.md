@@ -1,39 +1,27 @@
+![Illustrated developer room for Cherylin Andrea F](./assets/room.svg)
 
+Aspiring Agentic AI Engineer · Applied Machine Learning. The monitor lists what I'm building and what I'm learning; the shelf holds a few of the tools I reach for.
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=cherylinandrea"><img src="https://www.gitskins.com/api/section/hero?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea hero visual" /></a>
+<p>
+  <a href="mailto:fcherylimn@gmail.com"><img src="./assets/social-email.svg" height="34" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="./assets/social-linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/Cherylin_Andrea/"><img src="./assets/social-leetcode.svg" height="34" alt="LeetCode"></a>
+  <a href="https://github.com/cherylinandrea"><img src="./assets/social-github.svg" height="34" alt="GitHub"></a>
 </p>
 
-<p align="center"> Agentic AI engineer </p>
+![About Cherylin Andrea F](./assets/about.svg)
 
+![Tech stack](./assets/stack.svg)
 
+## > PROJECTS
 
-Messing around with data and machine learning, building cool stuff, and open to new ideas and collabs!
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=cherylinandrea&theme=github-dark" alt="cherylinandrea contribution activity" />
+<p>
+  <a href="https://github.com/cherylinandrea/EMOTUNE"><img src="./assets/project-1.svg" width="48.5%" alt="EmoTune"></a>
+  <a href="https://github.com/cherylinandrea/RoadTrack-AI"><img src="./assets/project-2.svg" width="48.5%" alt="RoadTrackAI"></a>
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea stats visual" />
-</p>
+## > FOCUS
 
-<p><code>25 contributions</code> · <code>2 day streak</code></p>
-
-- **[RoadTrack-AI](https://github.com/cherylinandrea/RoadTrack-AI)** — RoadTrack-AI is an AI-powered road damage detection platform that identifies potholes, cracks, and surface wear from images using YOLOv8/Faster R-CNN. Built a FastAPI inference pipeline with Gradio/Streamlit, integrated GPS geo-tagging, MLflow, and DVC for scalable deployment and reproducible ML workflows.  · 
-- **[EMOTUNE](https://github.com/cherylinandrea/EMOTUNE)** — AI-powered music recommendation system that detects real-time facial emotions via webcam using DeepFace and suggests mood-based songs from Spotify. · 
-- **[cherylinandrea](https://github.com/cherylinandrea/cherylinandrea)** — Featured public work · 
-
-<p><code>cherylinandrea@github:~$ toolbox --list</code></p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea stack visual" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea social visual" />
-</p>
-
-<a href="https://github.com/cherylinandrea">GitHub</a>
-
-<p align="center"><sub>Cherylin Andrea · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=cherylinandrea">GitSkins</a></sub></p>
+- Building end-to-end ML applications, from model training to a working interface
+- Applied computer vision: facial emotion recognition and road damage detection
+- Exploring Agentic AI, LLM applications and RAG, next on my learning list
