@@ -1,80 +1,54 @@
-<div align="center">
-
-# Cherylin Andrea
- Agentic AI Engineer<br>
-AI &amp; Data Science · B.Tech<br>
-<sub>Computer vision and applied machine learning, mostly in Python.</sub>
-
-<p>
-<a href="mailto:fcherylimn@gmail.com"><img src="https://api.iconify.design/simple-icons/gmail.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;Email</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/Cherylin_Andrea/"><img src="https://api.iconify.design/simple-icons/leetcode.svg?color=%237c93b5" height="18" align="middle" alt="">&nbsp;LeetCode</a>
-</p>
-
-</div>
-
-<br>
+## Delivery pipeline
 
 <p align="center">
-  <img src="github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation on a GitHub contribution graph">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=cherylinandrea"><img src="https://www.gitskins.com/api/section/hero?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea hero visual" /></a>
 </p>
 
+**Cherylin Andrea** · Frontend or full-stack engineer
 
+## Operating principles
 
-<h3 align="center">Technology</h3>
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 3
+COMMUNITY   = 2 followers</code></pre>
 
-<br>
+Messing around with data and machine learning, building cool stuff, and open to new ideas and collabs!
 
-<p align="center"><sub><b>Languages</b></sub></p>
+## Uptime in motion
+
 <p align="center">
-<img src="https://api.iconify.design/simple-icons/python.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/octicon/database-24.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;SQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/typescript.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;TypeScript
+  <img src="https://www.gitskins.com/api/section/heatmap?username=cherylinandrea&theme=github-dark" alt="cherylinandrea contribution activity" />
 </p>
 
-<br>
+## Service signals
 
-<p align="center"><sub><b>Machine Learning</b></sub></p>
 <p align="center">
-<img src="https://api.iconify.design/simple-icons/pytorch.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;PyTorch&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;scikit-learn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/octicon/workflow-24.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;XGBoost&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/numpy.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;NumPy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/pandas.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;pandas
+  <img src="https://www.gitskins.com/api/section/stats?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea stats visual" />
 </p>
 
-<br>
+<p><code>25 contributions</code> · <code>2 day streak</code></p>
 
-<p align="center"><sub><b>Computer Vision</b></sub></p>
+## Infrastructure shipped
+
+- **[RoadTrack-AI](https://github.com/cherylinandrea/RoadTrack-AI)** — RoadTrack-AI is an AI-powered road damage detection platform that identifies potholes, cracks, and surface wear from images using YOLOv8/Faster R-CNN. Built a FastAPI inference pipeline with Gradio/Streamlit, integrated GPS geo-tagging, MLflow, and DVC for scalable deployment and reproducible ML workflows.  · ⭐ 1
+- **[EMOTUNE](https://github.com/cherylinandrea/EMOTUNE)** — AI-powered music recommendation system that detects real-time facial emotions via webcam using DeepFace and suggests mood-based songs from Spotify. · ⭐ 1
+- **[cherylinandrea](https://github.com/cherylinandrea/cherylinandrea)** — Featured public work · ⭐ 0
+
+## Platform toolkit
+
+<p><code>cherylinandrea@github:~$ toolbox --list</code></p>
+
 <p align="center">
-<img src="https://api.iconify.design/simple-icons/yolo.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;YOLO&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/opencv.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;OpenCV&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/mediapipe.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;MediaPipe&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/onnx.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;ONNX
+  <img src="https://www.gitskins.com/api/section/stack?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea stack visual" />
 </p>
 
-<br>
+## Keep it moving
 
-<p align="center"><sub><b>Backend &amp; Development</b></sub></p>
 <p align="center">
-<img src="https://api.iconify.design/simple-icons/fastapi.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;FastAPI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/postgresql.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;PostgreSQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/react.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;React&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Next.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/tailwindcss.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Tailwind&nbsp;CSS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/docker.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Docker
+  <img src="https://www.gitskins.com/api/section/social?username=cherylinandrea&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177776264%3Fu%3D5181243ec04a2998ddbacddf02a94b7b9d3f2795%26v%3D4" alt="cherylinandrea social visual" />
 </p>
 
-<br>
+<a href="https://github.com/cherylinandrea">GitHub</a>
 
-<p align="center"><sub><b>Tools</b></sub></p>
-<p align="center">
-<img src="https://api.iconify.design/simple-icons/git.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;Git&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons/github.svg?color=%237c93b5" height="32" align="middle" alt="">&nbsp;&nbsp;GitHub
-</p>
-
----
-
-### Currently exploring
-
-Agentic AI · LLM Applications · RAG · Advanced Machine Learning
+<p align="center"><sub>Cherylin Andrea · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=cherylinandrea">GitSkins</a></sub></p>
