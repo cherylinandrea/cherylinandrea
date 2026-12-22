@@ -3,7 +3,7 @@
 Aspiring Agentic AI Engineer · Applied Machine Learning. The monitor lists what I'm building and what I'm learning; the shelf holds a few of the tools I reach for.
 
 <p>
-  <a href="mailto:fcherylimn@gmail.com"><img src="./assets/social-email.svg" height="34" alt="Email"></a>
+  <a href="mailto:fcherylin@gmail.com"><img src="./assets/social-email.svg" height="34" alt="Email"></a>
   <a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="./assets/social-linkedin.svg" height="34" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/Cherylin_Andrea/"><img src="./assets/social-leetcode.svg" height="34" alt="LeetCode"></a>
   <a href="https://github.com/cherylinandrea"><img src="./assets/social-github.svg" height="34" alt="GitHub"></a>
