@@ -1,4 +1,4 @@
-<a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="./assets/room.svg" width="100%" alt="Illustrated developer room for Cherylin Andrea F"></a>
+<a href="#"><img src="./assets/room.svg" width="100%" alt="Illustrated developer room for Cherylin Andrea F"></a>
 
 Aspiring Agentic AI Engineer · Applied Machine Learning. The monitor lists what I'm building and what I'm learning; the shelf holds a few of the tools I reach for.
 
@@ -9,9 +9,9 @@ Aspiring Agentic AI Engineer · Applied Machine Learning. The monitor lists what
   <a href="https://github.com/cherylinandrea"><img src="./assets/social-github.svg" height="34" alt="GitHub"></a>
 </p>
 
-![About Cherylin Andrea F](./assets/about.svg)
+<a href="#"><img src="./assets/about.svg" width="100%" alt="About Cherylin Andrea F"></a>
 
-![Tech stack](./assets/stack.svg)
+<a href="#"><img src="./assets/stack.svg" width="100%" alt="Tech stack"></a>
 
 ## > PROJECTS
 
