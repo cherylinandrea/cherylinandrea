@@ -1,4 +1,4 @@
-![Illustrated developer room for Cherylin Andrea F](./assets/room.svg)
+<a href="https://www.linkedin.com/in/cherylin-andrea-666ch6x6"><img src="./assets/room.svg" width="100%" alt="Illustrated developer room for Cherylin Andrea F"></a>
 
 Aspiring Agentic AI Engineer · Applied Machine Learning. The monitor lists what I'm building and what I'm learning; the shelf holds a few of the tools I reach for.
 
